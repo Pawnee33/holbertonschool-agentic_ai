@@ -6,7 +6,7 @@ function Button({ children, href, variant = "primary" }) {
   }
 
     if (variant === "secondary") {
-    classStyle += " border border-slate-800 bg-sl te-950 hover:bg-slate-900";
+    classStyle += " border border-slate-800 bg-slate-950 hover:bg-slate-900 shadow-lg shadow-slate-950/40";
   }
 
   return (

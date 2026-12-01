@@ -11,10 +11,10 @@ function Header() {
 
             <nav className="flex flex-row justify-center items-center text-xs text-slate-500 gap-8">
               <ul className="hidden md:flex flex-row justify-center items-center gap-8">
-                <li><a href="#about-section" className="hover:text-slate/50">About</a></li>
-                <li><a href="#features-section" className="hover:text-slate/50">Features</a></li>
-                <li><a href="#insights-section" className="hover:text-slate/50">Insights</a></li>
-                <li><a href="#contact-section" className="hover:text-slate/50">Contact</a></li>
+                <li><a href="#about-section" className="hover:text-slate-50">About</a></li>
+                <li><a href="#features-section" className="hover:text-slate-50">Features</a></li>
+                <li><a href="#insights-section" className="hover:text-slate-50">Insights</a></li>
+                <li><a href="#contact-section" className="hover:text-slate-50">Contact</a></li>
               </ul>
               
               <Button href="https://www.holbertonschool.fr/rejoindre-lhippocamp">
