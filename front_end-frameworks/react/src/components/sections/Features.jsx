@@ -1,4 +1,3 @@
-import { Bot, Workflow, Brain, Database, Wrench, ShieldCheck } from "lucide-react";
 import SectionBadge from "../ui/SectionBadge.jsx";
 import SectionTitle from "../ui/SectionTitle.jsx";
 import FeatureCard from "../cards/FeatureCard.jsx";
