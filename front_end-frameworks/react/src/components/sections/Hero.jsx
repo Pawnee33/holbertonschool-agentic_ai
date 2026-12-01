@@ -32,7 +32,7 @@ function Hero() {
       <div className="relative max-w-6xl mx-auto px-6 flex flex-col justify-center items-center gap-8 text-center">
         <SectionBadge>The future of coding</SectionBadge>
 
-        <h1 className="text-5xl md:text-7xl text-white font-black tracking-tight leading-none">
+        <h1 className="text-5xl md:text-7xl text-slate-50 font-black tracking-tight leading-none">
           Build smarter workflows
           <span className="block text-violet-300">with Agentic AI</span>
         </h1>
