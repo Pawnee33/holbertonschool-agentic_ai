@@ -2,7 +2,7 @@ function InsightCard({ insight, index }) {
   let insightClassStyle = "group relative min-h-80 rounded-3xl border border-slate-800 bg-slate-950 shadow-xl shadow-slate-950/40 overflow-hidden";
 
   if (index === 0) {
-    insightClassStyle = "group relative min-h-80 sm:col-span-2 rounded-3xl border border-slate-800 bg-slate-950 shadow-xl shadow-slate-950/40 overflow-hidden";
+    insightClassStyle += " sm:col-span-2";
   }
 
   return (
