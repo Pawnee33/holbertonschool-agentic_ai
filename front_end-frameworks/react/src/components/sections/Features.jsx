@@ -5,7 +5,7 @@ import features from "../../data/features.js";
 
 function Features() {
   return (
-    <section id="features-section" className="relative py-24 flex flex-col justify-center items-center bg-black overflow-hidden">
+    <section id="features-section" className="scroll-mt-24 relative py-24 flex flex-col justify-center items-center bg-black overflow-hidden">
       <div className="relative max-w-6xl mx-auto px-6 flex flex-col justify-center items-center gap-8 text-center">
         <SectionBadge>Features</SectionBadge>
 
