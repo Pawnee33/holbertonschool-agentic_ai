@@ -29,7 +29,7 @@ function Hero() {
       <div className="absolute inset-x-0 bottom-0 h-48 bg-linear-to-b from-transparent to-black"></div>
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,transparent_0%,rgba(2,6,23,0.45)_75%)]"></div>
 
-      <div className="relative max-w-6xl mx-auto px-6 flex flex-col justify-center items-center gap-8 text-center">
+      <div className="relative w-full max-w-6xl mx-auto px-6 flex flex-col justify-center items-center gap-8 text-center">
         <SectionBadge>The future of coding</SectionBadge>
 
         <h1 className="text-5xl md:text-7xl text-slate-50 font-black tracking-tight leading-none">
@@ -41,7 +41,7 @@ function Hero() {
           Create autonomous AI agents that think, plan, and execute complex tasks. Transform your business with intelligent automation.
         </p>
 
-        <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
+        <div className="flex flex-col mt-8 sm:flex-row justify-center items-center gap-4">
           <Button href="https://www.holbertonschool.fr/">
             Start learning with Holberton School →
           </Button>
