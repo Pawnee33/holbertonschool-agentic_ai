@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "bootstrap-icons/font/bootstrap-icons.css";
 
 html {
   scroll-behavior: smooth;
@@ -14,6 +13,6 @@ html {
 
 @utility hero-linear-background {
   background-image:
-    linear-gradient(to_right,rgba(148,163,184,0.12)_1px,transparent_1px),
-    linear-gradient(to_bottom,rgba((148,163,184,0.12)_1px,transparent_1px))
+    linear-gradient(to right,rgba(148,163,184,0.12) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(148,163,184,0.12) 1px,transparent 1px)
 }
