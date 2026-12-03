@@ -108,7 +108,7 @@ function Contact() {
             Enroll at Holberton School →
           </Button>
 
-          <Button href="https://www.holbertonschool.fr/rejoindre-lhippocamp" variant="secondary">
+          <Button href="https://www.holbertonschool.fr/admission" variant="secondary">
             Need more information?
           </Button>
         </div>
