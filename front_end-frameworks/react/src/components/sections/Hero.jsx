@@ -1,27 +1,9 @@
 import SectionBadge from "../ui/SectionBadge.jsx";
 import Button from "../ui/Button.jsx";
 import StatCard from "../cards/StatCard.jsx";
+import statsarea from "../../data/statsarea.js";
 
 function Hero() {
-  const statsarea = [
-    {
-      value: "10K+",
-      title: "Active agents"
-    },
-    {
-      value: "99.9%",
-      title: "Uptime"
-    },
-    {
-      value: "50M+",
-      title: "Tasks automated"
-    },
-    {
-      value: "24/7",
-      title: "Support"
-    },
-  ];
-
   return (
     <section id="hero-section" className="relative pt-36 pb-24 flex flex-col justify-center items-center border-b border-slate-900 bg-slate-950 overflow-hidden">
       <div className="absolute inset-0 hero-background"></div>
