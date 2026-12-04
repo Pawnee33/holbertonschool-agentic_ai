@@ -26,6 +26,8 @@ The same interface will later be adapted to other front-end frameworks (Vue, Sve
 - **Features**: reusable feature cards rendered from data
 - **Insights**: data loaded asynchronously through a service layer (`useState`, `useEffect`, `async` / `await`)
 - **Contact**: controlled form with frontend validation, dynamic styling and simulated submission
+- **Footer**: brand, social links, internal and external navigation, dynamic copyright year
+- Reusable UI components (`Button`, `SectionBadge`, `SectionTitle`, `Brand`, `SocialLink`) and cards (`StatCard`, `FeatureCard`, `InsightCard`) configured through props
 - Responsive, mobile-first layout using semantic HTML
 
 ### Project structure
@@ -60,6 +62,39 @@ npm run dev
 
 The app runs on [http://localhost:3000](http://localhost:3000).
 
+### Project setup (from scratch)
+
+Commands used to create and configure the project:
+
+```bash
+# 1. Create the React project with Vite (React + JavaScript)
+cd front_end-frameworks
+npm create vite@latest react -- --template react
+cd react
+npm install
+
+# 2. Tailwind CSS (v4) and its Vite plugin
+npm install tailwindcss @tailwindcss/vite
+
+# 3. Icons
+npm install lucide-react bootstrap-icons
+
+# 4. ESLint (interactive setup: JavaScript, problems, esm, React, no TypeScript, browser)
+npm init @eslint/config@latest
+
+# 5. GitHub Pages deployment
+npm install -D gh-pages
+```
+
+Then configure:
+
+- `vite.config.js`: `react()` and `tailwindcss()` plugins, `server: { host: "0.0.0.0", port: 3000 }`, `base: "./"`
+- `src/global.css`: `@import "tailwindcss";`
+- `src/main.jsx`: import `./global.css` and `bootstrap-icons/font/bootstrap-icons.css`
+- `eslint.config.js`: ignore the build folder with `globalIgnores(["dist"])`
+- `package.json`: add the `fix` and `deploy` scripts (see below)
+- `index.html`: `<title>`, `<meta name="description">` and favicons (in `public/`)
+
 ### Scripts
 
 | Command           | Description                                   |
@@ -81,4 +116,4 @@ npm run deploy
 
 ## Author
 
-**Pawnee Defize** — [GitHub](https://github.com/Pawnee33)
+**Pawnee Defize** : [GitHub](https://github.com/Pawnee33)
