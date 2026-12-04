@@ -32,7 +32,7 @@ function Insights() {
 
         <div className="w-full mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {error && (
-            <p className="text-sm textslate-500">{error}</p>
+            <p className="text-sm text-slate-500">{error}</p>
           )}
 
           {!error && insights.map(function (insight, index) {

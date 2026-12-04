@@ -18,7 +18,7 @@ function Footer() {
             <SocialLink href="https://www.instagram.com/holbertonfrance/" label="Instagram" iconName="bi bi-instagram" />
             <SocialLink href="https://www.tiktok.com/@holbertonfrance" label="TikTok" iconName="bi bi-tiktok" />
             <SocialLink href="https://x.com/HolbertonFRA" label="X" iconName="bi bi-twitter-x" />
-            <SocialLink href="https://www.youtube.com/@HolbertonFrance" label="Youtube" iconName="bi bi-youtube" />
+            <SocialLink href="https://www.youtube.com/@HolbertonFrance" label="YouTube" iconName="bi bi-youtube" />
           </div>
         </div>
 
