@@ -1,16 +1,113 @@
-# React + Vite
+# Front-end Frameworks: React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive landing page about **Agentic AI**, built with React, Vite and Tailwind CSS.
 
-Currently, two official plugins are available:
+The same interface will later be adapted to other front-end frameworks (Vue, Svelte) to compare their approaches.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Live demo:** [pawnee33.github.io/holbertonschool-agentic_ai/front_end-frameworks/react](https://pawnee33.github.io/holbertonschool-agentic_ai/front_end-frameworks/react/)
 
-## React Compiler
+### Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React](https://react.dev/) with [Vite](https://vite.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Lucide React](https://lucide.dev/) and [Bootstrap Icons](https://icons.getbootstrap.com/)
+- [ESLint](https://eslint.org/)
+- [GitHub Pages](https://pages.github.com/) with [gh-pages](https://www.npmjs.com/package/gh-pages)
 
-## Expanding the ESLint configuration
+### Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Header**: fixed navigation with anchor links
+- **Hero**: introduction, call-to-action links and key stats
+- **About**: Traditional AI vs Agentic AI comparison and steps rendered from data
+- **Features**: reusable feature cards rendered from data
+- **Insights**: data loaded asynchronously through a service layer (`useState`, `useEffect`, `async` / `await`)
+- **Contact**: controlled form with frontend validation, dynamic styling and simulated submission
+- **Footer**: brand, social links, internal and external navigation, dynamic copyright year
+- Reusable UI components (`Button`, `SectionBadge`, `SectionTitle`, `Brand`, `SocialLink`) and cards (`StatCard`, `FeatureCard`, `InsightCard`) configured through props
+- Responsive, mobile-first layout using semantic HTML
+
+### Project structure
+
+```
+front_end-frameworks/react/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── cards/
+│   │   ├── layout/
+│   │   ├── sections/
+│   │   └── ui/
+│   ├── data/
+│   ├── services/
+│   ├── global.css
+│   ├── App.jsx
+│   └── main.jsx
+├── eslint.config.js
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+### Getting started
+
+```bash
+cd front_end-frameworks/react
+npm install
+npm run dev
+```
+
+The app runs on [http://localhost:3000](http://localhost:3000).
+
+### Project setup (from scratch)
+
+Commands used to create and configure the project:
+
+```bash
+# 1. Create the React project with Vite (React + JavaScript)
+cd front_end-frameworks
+npm create vite@latest react -- --template react
+cd react
+npm install
+
+# 2. Tailwind CSS (v4) and its Vite plugin
+npm install tailwindcss @tailwindcss/vite
+
+# 3. Icons
+npm install lucide-react bootstrap-icons
+
+# 4. ESLint (interactive setup: JavaScript, problems, esm, React, no TypeScript, browser)
+npm init @eslint/config@latest
+
+# 5. GitHub Pages deployment
+npm install -D gh-pages
+```
+
+Then configure:
+
+- `vite.config.js`: `react()` and `tailwindcss()` plugins, `server: { host: "0.0.0.0", port: 3000 }`, `base: "./"`
+- `src/global.css`: `@import "tailwindcss";`
+- `src/main.jsx`: import `./global.css` and `bootstrap-icons/font/bootstrap-icons.css`
+- `eslint.config.js`: ignore the build folder with `globalIgnores(["dist"])`
+- `package.json`: add the `fix` and `deploy` scripts (see below)
+- `index.html`: `<title>`, `<meta name="description">` and favicons (in `public/`)
+
+### Scripts
+
+| Command           | Description                                   |
+| ----------------- | --------------------------------------------- |
+| `npm run dev`     | Start the development server (port 3000)      |
+| `npm run build`   | Build the production version into `dist/`     |
+| `npm run preview` | Preview the production build (port 8080)      |
+| `npm run lint`    | Check the code with ESLint                    |
+| `npm run fix`     | Fix ESLint issues automatically when possible |
+| `npm run deploy`  | Build and deploy to GitHub Pages              |
+
+### Deployment
+
+The project is deployed to the `gh-pages` branch, in the `front_end-frameworks/react` subfolder, so that other framework versions can be added without overwriting it:
+
+```bash
+npm run deploy
+```
+
+**Pawnee Defize** : [GitHub](https://github.com/Pawnee33)
