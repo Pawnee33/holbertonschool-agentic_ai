@@ -1,13 +1,13 @@
-<script setup>import { BrainCircuit } from "lucide-vue-next";</script>
+<script setup>
+import TheHeader from "@/components/layout/TheHeader.vue";
+/*import Hero from "@/components/sections/Hero.vue";
+import About from "@/components/sections/About.vue";
+import Features from "@/components/sections/Features.vue";
+import Insights from "@/components/sections/Insights.vue";
+import Contact from "@/components/sections/Contact.vue";
+import Footer from "@/components/layout/Footer.vue";*/
+</script>
 
 <template>
-  <h1 class="text-red-500">You did it!</h1>
-  <h2 class="text-blue-900">I use VUE JS</h2>
-  <BrainCircuit class="bg-violet-800 text-white" />
-  <p class="text-emerald-800">
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <TheHeader />
 </template>
-
-<style scoped></style>
