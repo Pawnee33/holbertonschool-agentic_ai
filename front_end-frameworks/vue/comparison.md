@@ -906,6 +906,7 @@ const submitButton = computed(() => {
 * Dans React, on écoute un événement avec un attribut comme onClick, onChange ou onSubmit, auquel on passe une fonction entre accolades.
 Dans le formulaire de Contact, onChange={handleChange} est appelé à chaque frappe, et onSubmit={handleSubmit} à l'envoi.
 La fonction reçoit l'objet event, qui donne accès au champ avec event.target, et permet d'empêcher le comportement par défaut avec event.preventDefault().
+
 ### Vue event handling.
 
 * Dans Vue, on écoute un événement avec la directive v-on, le plus souvent écrite en raccourci @, comme @click ou @submit, à laquelle on passe le nom d'une fonction entre guillemets.
