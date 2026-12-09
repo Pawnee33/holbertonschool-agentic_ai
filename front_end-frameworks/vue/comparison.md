@@ -759,7 +759,7 @@ return (
 
 ### Vue form management.
 
-*Pour récupérer ce que l'utilisateur tape, valider les champs et gérer l'envoi sans recharger la page, Vue utilise la directive v-model sur chaque champ, reliée à l'état réactif du formulaire (créé avec ref ou reactive).
+* Pour récupérer ce que l'utilisateur tape, valider les champs et gérer l'envoi sans recharger la page, Vue utilise la directive v-model sur chaque champ, reliée à l'état réactif du formulaire (créé avec ref ou reactive).
 v-model affiche l'état dans le champ et enregistre ce que l'utilisateur tape dans l'état, les deux en même temps.
 À l'envoi, @submit.prevent appelle handleSubmit : le modificateur .prevent empêche le navigateur de recharger la page, sans écrire event.preventDefault().
 La validation des champs est un computed (valid), recalculé seulement quand un champ change.
