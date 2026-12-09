@@ -440,6 +440,7 @@ onMounted(loadInsights);    <-------- chargement des données au montage
 
 * Les différences entre React et Vue un seul hook qui utilise une dépendance pour React et plusieurs lifecycle hooks pour Vue.
 
+---
 ## Conditional rendering:
 
 ### React conditional rendering.
@@ -524,6 +525,7 @@ const classTitle = computed(() => {
 
 * Les différences entre les deux React n'a pas d'équivalent avec v-show.
 
+---
 ## Dynamic rendering:
 
 ### React dynamic rendering.
@@ -593,6 +595,7 @@ const classStyle = computed(() => {
 
 * Les différences entre les deux, sont la syntaxe .map() et variable composant pour React et directive et balise special component :is pour Vue.
 
+---
 ## Forms:
 
 ### React form management.
@@ -895,6 +898,7 @@ const submitButton = computed(() => {
 
 * Les différences entre les deux, React demande value + onChange + setter, et Vue fait tout avec v-model. En React preventDefault() contre .prevent en Vue. Fonctions de validation contre computed en cache. Vue a moins de code, React est plus explicite.
 
+---
 ## Events:
 
 ### React event handling.
@@ -936,6 +940,7 @@ Les composants ont un nom en deux mots, sauf App, pour éviter les conflits avec
 
 * Les différences entre les deux, React utilise des fichiers .jsx et des noms d'un seul mot, alors que Vue utilise des fichiers .vue, l'alias @/ et des noms en deux mots imposés par son guide de style et ESLint.
 
+---
 ## AI-assisted migration:
 
 ### What AI tools were used ?
