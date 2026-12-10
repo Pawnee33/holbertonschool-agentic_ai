@@ -348,8 +348,16 @@ onMount(async () => {
 ## Forms and events:
 
 ### How form inputs are handled in Svelte.
+
+* On déclare **let formData = $state({ name: "", email: "", message: "" });**, puis on ajoute **bind:value={formData.name}** sur le champ.
+
 ### How events are handled in Svelte.
+
+* Un événement s'écrit comme un attribut HTML normal, en minuscules, avec la fonction entre accolades, **onsubmit={handleSubmit}** sur le formulaire et **oninput={handleChange}** sur les champs.
+
 ### How this compares with React and Vue.js.
+
+* Pour les champs, Svelte ressemble à Vue, **bind:value** fait le même travail que **v-model**, alors que React demande **value**, **onChange** et un **sette**r**. Pour les événements, Svelte ressemble plutôt à React, on écrit **onsubmit** (en minuscules, au lieu de **onSubmit**) et on garde **event.preventDefault()**, là où Vue utilise **@submit.prevent**.
 
 ## Project organization:
 
