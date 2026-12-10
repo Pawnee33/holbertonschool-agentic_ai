@@ -362,16 +362,38 @@ onMount(async () => {
 ## Project organization:
 
 ### How the Svelte project is organized.
+
+* Mon projet Svelte est organisé comme les deux autres : src/ contient App.svelte, main.js et global.css, puis les composants sont rangés dans components/ en quatre dossiers (ui/, layout/, cards/, sections/), et les données et le service sont dans data/ et services/.
+
 ### What stayed similar to the React and Vue.js projects.
+
+* L'arborescence est restée identique dans les trois projets, les mêmes dossiers, les mêmes 15 composants et les mêmes fichiers data/ et services/, copiés sans modification. J'ai aussi gardé les mêmes outils, Vite, Tailwind, Bootstrap Icons, ESLint et gh-pages, avec les mêmes scripts et le même port 3000.
+
 ### What changed because of Svelte-specific conventions.
+
+* Ce qui a changé, ce sont les fichiers en .svelte, le démarrage de l'application avec mount() dans main.js, et les icônes importées depuis @lucide/svelte. J'ai aussi dû configurer ESLint à la main avec le plugin Svelte et désactiver checkJs.
 
 ## AI-assisted migration:
 
 ### What AI tools were used.
+
+* J'ai utilisé Claude comme coach pendant la migration, il m'expliquait les notions de Svelte, me donnait la configuration du setup, relisait chaque composant que j'écrivais et m'aidait à comprendre les erreurs d'ESLint et de VS Code. J'ai aussi utilisé ESLint et l'extension Svelte de VS Code pour repérer les erreurs.
+
 ### How the previous React and Vue.js versions helped the Svelte migration.
+
+* Comme j'avais déjà fait la migration vers Vue, je connaissais les notions et la méthode, je partais du fichier React, je repérais les props, l'état et les listes, puis je les traduisais en Svelte. React m'a servi de modèle pour la logique et les props, que Svelte écrit presque de la même façon, et Vue m'a aidé pour le template.
+
 ### What worked well during the migration.
+
+* Les composants simples (ui/ et cards/) se sont migrés très vite, puisqu'il suffisait de changer className en class et les props en $props(). Les dossiers data/ et services/ ont été copiés sans aucune modification, et le rendu final est identique à la version React.
+
 ### What required manual review or correction.
+
+* Remplacer {"✦"} refusé par ESLint.
+
 ### How project structure affected the quality of the migration.
+
+* La structure claire du projet React a beaucoup amélioré la migration. Comme chaque composant avait un seul rôle et que les données étaient séparées dans data/ et services/, j'ai pu migrer fichier par fichier, en commençant par les plus petits (ui/, cards/) et en finissant par les sections.
 
 ## Professional perspective:
 
