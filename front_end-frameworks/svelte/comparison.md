@@ -398,6 +398,17 @@ onMount(async () => {
 ## Professional perspective:
 
 ### What this project taught you about adapting to a new framework.
+
+* Ce projet m'a appris que je n'avais pas forcément besoin de connaître la syntaxe de chaque framework mais de connaître les concepts car ce sont les mêmes dans chaque framework.
+
 ### Why understanding component architecture matters more than memorizing syntax.
+
+* L'architecture reste la même dans chaque framework à part le multi-word dans Vue rien ne change. Et la syntaxe je peux la retrouver dans la doc ou demander à l'IA pour trouver ce que je cherche plus rapidement.
+
 ### How AI can help reduce the barrier between frontend frameworks.
+
+* L'IA m'a aidé à trouver les équivalents plus rapidement et mieux comprendre le fonctionnement de chaque framework et m'a fait gagner du temps.
+
 ### Why developers still need to read, test, debug and validate generated code.
+
+* L'IA peut se tromper et proposer du code qui ne fonctionne pas. Il faut lancer la commande npm run lint pour voir s'il n'y a pas de problème de syntaxe ou autre avant le déploiement. Et tester l'application voir si tout fonctionne bien et checker si il y a un problème et c'est le développeur qui reste responsable du produit fini à la fin.
